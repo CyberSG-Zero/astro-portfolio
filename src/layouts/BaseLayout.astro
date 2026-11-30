@@ -153,8 +153,11 @@ const structuredData = {
     },
     {
       '@type': 'WebSite',
-      url: canonical,
-      name: 'CyberSG Portfolio',
+      // La site name se elige a partir del WebSite de la home: nombre corto,
+      // URL raíz canónica fija y alternativas coherentes con og:site_name.
+      name: 'CyberSG',
+      alternateName: ['CyberSG Portfolio', 'cybersg.dev'],
+      url: new URL('/', site).href,
       description: c.website,
       inLanguage: lang,
       publisher: {
